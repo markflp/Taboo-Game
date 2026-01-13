@@ -1,0 +1,123 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f4f6fb;
+}
+
+.container {
+  padding: 16px;
+}
+
+.card {
+  background: white;
+  border-radius: 18px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.08);
+}
+
+.hidden {
+  display: none;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+label {
+  font-weight: 700;
+  display: block;
+  margin-top: 10px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 14px;
+  font-size: 16px;
+  border: none;
+  border-radius: 14px;
+  font-weight: 700;
+}
+
+.primary {
+  background: #4f6bed;
+  color: white;
+}
+
+.success {
+  background: #5fa877;
+  color: white;
+}
+
+.danger {
+  background: #c84e45;
+  color: white;
+}
+
+.scoreboard {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.team {
+  flex: 1;
+  background: white;
+  border-radius: 16px;
+  padding: 14px;
+  text-align: center;
+}
+
+.team div:first-child {
+  font-weight: 700;
+}
+
+.team div:last-child {
+  font-size: 36px;
+  font-weight: 900;
+}
+
+.turn {
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.timer {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+#word {
+  text-align: center;
+  font-size: 34px;
+  margin: 16px 0;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  background: #f1f5f9;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 6px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
